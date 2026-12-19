@@ -11,13 +11,13 @@ Explainable deep learning for handwritten digit and mathematical expression reco
 - Explore model analytics, CNN and ANN comparison, Grad-CAM and convolutional feature maps.
 - Browse MNIST samples and manage local prediction history.
 
-![Overview dashboard](screenshots/submission/overview.png)
+![Overview dashboard](assets/overview.png)
 
 | Recognition Studio | Explainable AI |
 | --- | --- |
-| ![Recognition](screenshots/submission/single-digit.png) | ![Explainable AI](screenshots/submission/explainable-ai.png) |
+| ![Recognition](assets/single-digit.png) | ![Explainable AI](assets/explainable-ai.png) |
 
-[Multi-digit](screenshots/submission/multi-digit.png) · [Expressions](screenshots/submission/math-problem.png) · [Decorative input](screenshots/submission/decorative-14.png) · [Rotated input](screenshots/submission/rotated-number.png) · [Invalid input](screenshots/submission/invalid-input.png) · [Analytics](screenshots/submission/model-analytics.png) · [Comparison](screenshots/submission/model-comparison.png) · [Dataset Explorer](screenshots/submission/dataset-explorer.png) · [History](screenshots/submission/prediction-history.png)
+[Multi-digit](assets/multi-digit.png) · [Expressions](assets/math-problem.png) · [Decorative input](assets/decorative-14.png) · [Rotated input](assets/rotated-number.png) · [Invalid input](assets/invalid-input.png) · [Analytics](assets/model-analytics.png) · [Comparison](assets/model-comparison.png) · [Dataset Explorer](assets/dataset-explorer.png) · [History](assets/prediction-history.png)
 
 Screenshots show the running local application. Recognition examples use held-out MNIST images or synthetic test fixtures. The history screenshot comes from an isolated demonstration database.
 

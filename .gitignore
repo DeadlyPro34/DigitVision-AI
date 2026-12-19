@@ -47,8 +47,6 @@ data/
 
 # Superseded local report and screenshot drafts
 docs/Project_Report.pdf
-screenshots/*.png
-reports/screenshots/
 
 # The canonical report is stored in the project root
 docs/DigitVision_AI_Project_Report.pdf

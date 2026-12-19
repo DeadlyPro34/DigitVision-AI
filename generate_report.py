@@ -11,7 +11,7 @@ from reportlab.lib.units import mm
 from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 ROOT = Path(__file__).resolve().parent
-SCREENSHOTS = ROOT / "screenshots" / "submission"
+SCREENSHOTS = ROOT / "assets"
 OUTPUT = ROOT / "DigitVision_AI_Project_Report.pdf"
 TITLE = "DigitVision AI — Explainable Deep Learning System for Handwritten Digit and Mathematical Expression Recognition"
 STUDENT = ["[Student name]", "[Enrollment number]", "[Institution]", "[Department]", "[Academic year]", "[Supervisor]"]

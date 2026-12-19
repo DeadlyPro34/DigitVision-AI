@@ -9,7 +9,7 @@ MODELS_DIR = BASE_DIR / "models"
 REPORTS_DIR = BASE_DIR / "reports"
 ASSETS_DIR = BASE_DIR / "assets"
 DOCS_DIR = BASE_DIR / "docs"
-SCREENSHOTS_DIR = BASE_DIR / "screenshots"
+SCREENSHOTS_DIR = ASSETS_DIR
 DATA_DIR = BASE_DIR / "data"
 
 # Dataset files

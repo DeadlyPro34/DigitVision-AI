@@ -15,7 +15,7 @@ from urllib.request import urlopen
 from tornado.websocket import websocket_connect
 
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-OUTPUT = Path(__file__).resolve().parent / "screenshots"
+OUTPUT = Path(__file__).resolve().parents[1] / "assets"
 PAGES = [
     ("Model_Analytics", "Model Analytics", "model-analytics"),
     ("Model_Comparison", "CNN vs ANN Model Comparison", "model-comparison"),
