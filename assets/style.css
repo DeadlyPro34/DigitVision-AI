@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-main: #09090B;
+    --bg-sidebar: #0F0F12;
+    --bg-card: #18181B;
+    --bg-elevated: #202024;
+    --border-color: #27272A;
+    --accent-primary: #8B5CF6;
+    --accent-secondary: #6366F1;
+    --success: #22C55E;
+    --warning: #F59E0B;
+    --error: #EF4444;
+    --text-primary: #FAFAFA;
+    --text-secondary: #A1A1AA;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--text-primary);
+}
+
+.stApp {
+    background-color: var(--bg-main);
+}
+
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+}
+
+/* Hide Streamlit footer & deploy button while keeping sidebar toggle */
+footer {visibility: hidden;}
+.stDeployButton {display: none;}
+#MainMenu {visibility: hidden;}
+
+/* Page header */
+.dv-page-header {
+    padding: 0.25rem 0 1.25rem 0;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.dv-page-title {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.dv-page-subtitle {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin-top: 0.3rem;
+}
+
+/* Metric & content cards */
+.dv-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    transition: border-color 0.2s ease;
+}
+
+.dv-card:hover {
+    border-color: #3F3F46;
+}
+
+.dv-metric-label {
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+    margin-bottom: 0.35rem;
+}
+
+.dv-metric-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.2;
+}
+
+.dv-metric-sub {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    margin-top: 0.35rem;
+}
+
+/* Prediction hero card */
+.dv-pred-hero {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.dv-pred-digit {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+    line-height: 1;
+    margin: 0.25rem 0;
+}
+
+.dv-badge {
+    display: inline-block;
+    padding: 0.22rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.dv-badge-success {
+    background-color: rgba(34, 197, 94, 0.15);
+    color: var(--success);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.dv-badge-warning {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: var(--warning);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.dv-badge-accent {
+    background-color: rgba(139, 92, 246, 0.15);
+    color: var(--accent-primary);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 500;
+    border: 1px solid var(--border-color);
+    transition: all 0.15s ease;
+}
+
+.stButton > button[kind="primary"] {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: #FFFFFF;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: #7C3AED;
+    border-color: #7C3AED;
+}
+
+/* Empty state */
+.dv-empty-state {
+    background-color: var(--bg-card);
+    border: 1px dashed var(--border-color);
+    border-radius: 10px;
+    padding: 2.25rem 1.5rem;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+/* Improve drawable canvas toolbar icon contrast on dark background */
+iframe[title="streamlit_drawable_canvas.st_canvas"] {
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: #000000;
+}

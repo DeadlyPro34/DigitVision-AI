@@ -1,0 +1,3 @@
+# Preserve byte-for-byte CSV contents for SHA-256 manifests.
+dataset/*.csv -text whitespace=cr-at-eol
+dataset/synthetic/*.csv -text whitespace=cr-at-eol

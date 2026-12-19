@@ -1,0 +1,20 @@
+{
+  "sha256": "a28d5d4234025db5d4475f1a34ef64c1b9313b426e5b285af26dfce3fa4f5388",
+  "parts": [
+    {
+      "file": "mnist_train_part_01.csv",
+      "rows": 20000,
+      "sha256": "80e807493f4b7bd5b88681a179bb88c9580feb10d4a900e53ce19218afaa446c"
+    },
+    {
+      "file": "mnist_train_part_02.csv",
+      "rows": 20000,
+      "sha256": "da6fff48b9bcc79f468f406343fac79a3fe4b83abed78626b26a403e0925c893"
+    },
+    {
+      "file": "mnist_train_part_03.csv",
+      "rows": 20000,
+      "sha256": "6d21adfd8a24f6bb2e194f2fcc5d8f1e62d4a84fc58598dea85a6dcf265efb9d"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local SQLite prediction database
+*.db
+*.sqlite
+*.sqlite3
+data/predictions.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+tmp/
+*.assembling
+*.bak
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Reconstruct from the versioned, size-limited parts
+dataset/mnist_train.csv
+
+# Private application data and SQLite sidecars
+data/
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+
+# Superseded local report and screenshot drafts
+docs/Project_Report.pdf
+screenshots/*.png
+reports/screenshots/
+
+# The canonical report is stored in the project root
+docs/DigitVision_AI_Project_Report.pdf

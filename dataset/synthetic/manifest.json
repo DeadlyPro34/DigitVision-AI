@@ -1,0 +1,22 @@
+{
+  "provenance": "Reconstructed with current source generators and seeds. Original in-memory arrays were not saved.",
+  "format": "Each row has partition, label and 784 row-major uint8 pixels. Divide pixels by 255 for model inputs.",
+  "seed": 42,
+  "validator_negative_files": [
+    "validator_negative_01.csv",
+    "validator_negative_02.csv",
+    "validator_negative_03.csv"
+  ],
+  "validator_positive_source": "First 12000 rows of mnist_train.csv; test uses first 2000 rows of mnist_test.csv.",
+  "operator_files": [
+    "operator_01.csv",
+    "operator_02.csv"
+  ],
+  "operator_labels": [
+    "+",
+    "-",
+    "×",
+    "÷",
+    "="
+  ]
+}

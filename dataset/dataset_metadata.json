@@ -1,0 +1,37 @@
+{
+  "dataset_name": "MNIST Handwritten Digits",
+  "source": "Modified National Institute of Standards and Technology (via TensorFlow/Keras)",
+  "train_samples": 60000,
+  "test_samples": 10000,
+  "total_samples": 70000,
+  "image_shape": [
+    28,
+    28,
+    1
+  ],
+  "num_classes": 10,
+  "train_class_distribution": {
+    "0": 5923,
+    "1": 6742,
+    "2": 5958,
+    "3": 6131,
+    "4": 5842,
+    "5": 5421,
+    "6": 5918,
+    "7": 6265,
+    "8": 5851,
+    "9": 5949
+  },
+  "test_class_distribution": {
+    "0": 980,
+    "1": 1135,
+    "2": 1032,
+    "3": 1010,
+    "4": 982,
+    "5": 892,
+    "6": 958,
+    "7": 1028,
+    "8": 974,
+    "9": 1009
+  }
+}

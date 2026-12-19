@@ -1,0 +1,28 @@
+{
+  "dataset": "dataset/mnist_test.csv",
+  "samples": 10000,
+  "models": {
+    "cnn": {
+      "file": "digit_model.keras",
+      "sha256": "9d76ca7725dc0fe8a3e7f4929eac2d3503ac80d5779c806d01c4eb2a3f1a6876",
+      "parameters": 241930,
+      "correct": 9907,
+      "accuracy": 0.9907,
+      "loss": 0.02819621635834967,
+      "precision_weighted": 0.9907306433897771,
+      "recall_weighted": 0.9907,
+      "f1_weighted": 0.9906958470549354
+    },
+    "ann": {
+      "file": "ann_model.keras",
+      "sha256": "7faf2f14b6e9b94e41c8ad8456a446656cef046c6ab7c5d11f1cee43f05110f5",
+      "parameters": 235146,
+      "correct": 9825,
+      "accuracy": 0.9825,
+      "loss": 0.057661608098177136,
+      "precision_weighted": 0.9825583998006882,
+      "recall_weighted": 0.9825,
+      "f1_weighted": 0.9825016122282555
+    }
+  }
+}
